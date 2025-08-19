@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #1e3a46);
+    color: #fff;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+h1 {
+    margin-top: 90px;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    color: #f9c80e;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #ffffff10;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 1rem;
+    height: 200px;
+    object-fit: cover;
+}
+
+.name {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.goals {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    color: #fbc531;
+}
+
+.country {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.description {
+    font-size: 0.95rem;
+    margin-top: 0.8rem;
+    color: #ddd;
+}
+
+footer {
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #bbb;
+}
